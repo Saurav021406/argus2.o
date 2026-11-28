@@ -418,4 +418,4 @@ argus2.o/
 
 This repository combines a broad legacy MCP desktop-automation server with a newer, modular learned-agent research pipeline. Live behavior depends on Windows, local configuration, installed dependencies, database connectivity, client-side MCP allowlists, and the learned checkpoint/data available on the machine.
 
-Contributions and issue reports are welcome. Include the operating system, Python version, server mode, command, and sanitized error output when reporting a problem.
+Contributions and issue reports are welcome.. Include the operating system, Python version, server mode, command, and sanitized error output when reporting a problem.
