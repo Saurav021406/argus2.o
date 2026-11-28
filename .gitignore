@@ -10,3 +10,5 @@ runs_*/
 .env.*
 !.env.example
 camera-screen.png
+
+demo-logs/
