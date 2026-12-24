@@ -77,8 +77,12 @@ argus-server = "argus_server:main"
 argus-local = "argus.local_cli:main"
 
 [tool.setuptools]
-packages = ["argus"]
-py-modules = ["argus_server", "argus_office"]
+py-modules = ["argus_server", "argus_office", "argus_sqlserver"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["argus", "argus.*"]
+namespaces = false
 
 [tool.setuptools.package-dir]
 "" = "."
